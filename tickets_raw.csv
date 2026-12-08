@@ -1,0 +1,47 @@
+text,category
+"I was charged twice on my invoice for the monthly subscription",Billing
+"The app shows an error and crashes when I open the dashboard",Technical
+"I forgot my account password and the reset email never arrives",Account
+"Please send me the invoice for my last payment",Billing
+"I get a server error when I upload a file in the app",Technical
+"Please change the email address on my account",Account
+"My card payment was declined but I was still charged on the invoice",billing
+"The export button shows an error and the app crashes",TECHNICAL
+"How do I delete my account and remove my profile",Account
+"I WAS CHARGED TWICE ON MY INVOICE FOR THE MONTHLY SUBSCRIPTION",Billing
+"I need a refund for the annual subscription payment",Billing
+"Search is not loading and the page shows an error in the browser",Technical
+"I want to add a new user to my account",Account
+"Please refund the duplicate charge on my card",Billing
+"The mobile app crashes and freezes after the latest update",Technical
+"My account login is locked after too many password attempts",account
+"The amount on my invoice is wrong, I was overcharged for the subscription",Billing
+"API requests return an error and the app is timing out",Technical
+"Can you merge my two accounts and keep one login",Account
+"  the app shows an error and crashes when i open the dashboard  ",Technical
+"Why was there an extra charge on my invoice this month",Billing
+"The app is not loading notifications and shows a sync error",Technical
+"I need to change the owner of the account and the login email",Account
+"The billing page shows an error when I open my invoice",Billing
+"The page is slow and crashes in the browser, it shows an error",Technical
+"How do I reset my password and enable two factor login",Account
+"I see an unknown charge on my card statement and need a refund",Billing
+"The Slack integration shows a sync error and the app stops loading",Technical
+"Please update the name and email on my profile account",Account
+"Please cancel the subscription and refund my last payment",Billing
+"The upload fails with a server error and the app crashes",Technical
+"I cannot log in to the app to see my invoice",Account
+"The tax is missing from my invoice and payment receipt",Billing
+"The report page shows an error and the sync is not loading",Technical
+"The app will not let me update the payment email on my account",Account
+"My card was charged after I deleted my profile",Billing
+"The login page keeps loading and shows an error in the app",Technical
+"I want to downgrade my subscription, will the payment be refunded",Billing
+"The video call crashes and the app shows an error",Technical
+"The payment page shows an error when I enter my card, I was charged",Billing
+"I get a server error when I upload a file in the app",Technical
+"How do I delete my account and remove my profile",
+"Why was there an extra charge on my invoice this month",
+"The mobile app crashes and freezes after the latest update",
+,Billing
+,Technical

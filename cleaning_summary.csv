@@ -1,0 +1,7 @@
+,before,after
+rows,46.0,38.0
+missing_text_pct,4.3,0.0
+missing_category_pct,6.5,0.0
+missing_values_total,5.0,0.0
+duplicate_rows,6.0,0.0
+distinct_category_spellings,6.0,3.0

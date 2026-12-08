@@ -1,0 +1,39 @@
+text,category
+search is not loading and the page shows an error in the browser,Technical
+the app is not loading notifications and shows a sync error,Technical
+the app will not let me update the payment email on my account,Account
+"the payment page shows an error when i enter my card, i was charged",Billing
+the report page shows an error and the sync is not loading,Technical
+the video call crashes and the app shows an error,Technical
+i cannot log in to the app to see my invoice,Account
+the app shows an error and crashes when i open the dashboard,Technical
+my card payment was declined but i was still charged on the invoice,Billing
+my card was charged after i deleted my profile,Billing
+i see an unknown charge on my card statement and need a refund,Billing
+how do i reset my password and enable two factor login,Account
+"i want to downgrade my subscription, will the payment be refunded",Billing
+i was charged twice on my invoice for the monthly subscription,Billing
+why was there an extra charge on my invoice this month,Billing
+please update the name and email on my profile account,Account
+the slack integration shows a sync error and the app stops loading,Technical
+can you merge my two accounts and keep one login,Account
+api requests return an error and the app is timing out,Technical
+please change the email address on my account,Account
+the billing page shows an error when i open my invoice,Billing
+i need to change the owner of the account and the login email,Account
+the export button shows an error and the app crashes,Technical
+please refund the duplicate charge on my card,Billing
+i forgot my account password and the reset email never arrives,Account
+i get a server error when i upload a file in the app,Technical
+the mobile app crashes and freezes after the latest update,Technical
+my account login is locked after too many password attempts,Account
+"the page is slow and crashes in the browser, it shows an error",Technical
+i need a refund for the annual subscription payment,Billing
+the upload fails with a server error and the app crashes,Technical
+i want to add a new user to my account,Account
+please send me the invoice for my last payment,Billing
+please cancel the subscription and refund my last payment,Billing
+"the amount on my invoice is wrong, i was overcharged for the subscription",Billing
+how do i delete my account and remove my profile,Account
+the tax is missing from my invoice and payment receipt,Billing
+the login page keeps loading and shows an error in the app,Technical
