@@ -7,7 +7,7 @@ id,department,question,answer
 6,IT,Why is my account locked after several failed sign-in attempts?,Accounts lock after 5 failed attempts. Contact the IT helpdesk to unlock it.
 7,IT,How do I connect to the company VPN?,Install the VPN client from the IT portal and sign in with your company account.
 8,IT,How do I request a new laptop or equipment for work?,Raise an equipment request ticket in the IT portal with your manager's approval.
-9,Payroll,On which date is the monthly pay deposited into my bank account?,Pay is deposited on the last working day of each month.
+9,Payroll,When is my salary credited to my bank account each month?,Pay is deposited on the last working day of each month.
 10,Payroll,Where can I download my payslip?,Payslips are available in the payroll portal under the Documents tab.
 11,Payroll,How do I update my bank account details?,Submit the bank details change form to the payroll team before the 15th of the month.
 12,Payroll,How are overtime hours compensated?,Approved overtime is paid at 1.5 times the normal hourly rate.

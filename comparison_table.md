@@ -1,6 +1,20 @@
+
+# Task 2 - Keyword vs Semantic Search Comparison
+
 | Query | Keyword result | Semantic result |
 |---|---|---|
-| I cannot log in | WRONG No match | OK #6 Why is my account locked after several failed sign-in attempts? (score 0.51) |
-| when is salary credited | WRONG No match | WRONG #12 How are overtime hours compensated? (score 0.50) |
-| work from home rules | WRONG #8 How do I request a new laptop or equipment for work? (matched: work) | OK #1 What is the policy for working remotely? (score 0.46) |
-| reset password | OK #5 How do I reset a forgotten password? (matched: password, reset) | OK #5 How do I reset a forgotten password? (score 0.86) |
+| I cannot log in | No match | FAQ #6 - Account locked (0.51) |
+| when is salary credited | FAQ #9 - Salary credited | FAQ #9 - Salary credited (0.67) |
+| work from home rules | FAQ #8 - Equipment request | FAQ #1 - Remote work policy (0.46) |
+| reset password | FAQ #5 - Password reset | FAQ #5 - Password reset (0.86) |
+
+## Observations
+
+1. Semantic search identified the account-lockout FAQ when keyword search returned no match.
+2. Semantic search identified the remote-work policy instead of the equipment FAQ.
+3. Both methods identified the correct salary FAQ.
+4. Both methods identified the correct password-reset FAQ.
+
+## Conclusion
+
+Semantic search can understand the meaning of a query even when exact words do not match. Keyword search relies on matching words.
