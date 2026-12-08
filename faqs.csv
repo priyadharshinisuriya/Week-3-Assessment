@@ -1,0 +1,13 @@
+id,department,question,answer
+1,HR,What is the policy for working remotely?,Employees may work remotely up to 2 days per week with manager approval.
+2,HR,How many days of annual leave do I get?,Full-time employees get 20 days of paid annual leave per year.
+3,HR,How do I apply for sick leave?,Inform your manager and submit the sick leave form in the HR portal.
+4,HR,What is the dress code at the office?,Business casual is expected from Monday to Thursday and casual on Friday.
+5,IT,How do I reset a forgotten password?,Use the Forgot Password link on the sign-in page and follow the email instructions.
+6,IT,Why is my account locked after several failed sign-in attempts?,Accounts lock after 5 failed attempts. Contact the IT helpdesk to unlock it.
+7,IT,How do I connect to the company VPN?,Install the VPN client from the IT portal and sign in with your company account.
+8,IT,How do I request a new laptop or equipment for work?,Raise an equipment request ticket in the IT portal with your manager's approval.
+9,Payroll,On which date is the monthly pay deposited into my bank account?,Pay is deposited on the last working day of each month.
+10,Payroll,Where can I download my payslip?,Payslips are available in the payroll portal under the Documents tab.
+11,Payroll,How do I update my bank account details?,Submit the bank details change form to the payroll team before the 15th of the month.
+12,Payroll,How are overtime hours compensated?,Approved overtime is paid at 1.5 times the normal hourly rate.
